@@ -1,0 +1,23 @@
+manifestVersion: 1
+id: gariasf-evey
+category: Utilities
+name: evey
+version: "182a7c0"
+tagline: The kitchen terminal's server
+description: >-
+  The server behind evey's kitchen terminal: it renders the terminal's frames
+  on the home network and serves the backoffice over Tailscale only.
+releaseNotes: ""
+developer: gariasf
+website: https://github.com/gariasf/evey
+dependencies:
+  - tailscale
+repo: https://github.com/gariasf/evey
+support: https://github.com/gariasf/evey/issues
+port: 8023
+gallery: []
+path: ""
+defaultUsername: ""
+defaultPassword: ""
+submitter: gariasf
+submission: https://github.com/gariasf/evey-umbrel-store
